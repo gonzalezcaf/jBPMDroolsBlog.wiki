@@ -26,7 +26,7 @@ kieserver | rest-all
 
 [OUTCOMES]
 * You have the jBPM running! However, there are a lot of settings you can use or apply as security, persistence, clustering, cloud-native, tunning and so on and so forth.
-The next entries on the bloc will cover those topics.
+The next entries on the blog I will cover those topics.
 
 See you soon!
 
