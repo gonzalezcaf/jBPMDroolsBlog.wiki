@@ -1,7 +1,3 @@
-Date: Aug31st 2023
-
-***
-
 [OBJECTIVE]
 * Execute a simple first installation of the jBPM.
 
