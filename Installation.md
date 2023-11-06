@@ -1,7 +1,7 @@
-# [OBJECTIVE]
+##  [OBJECTIVE]
 * Execute a simple first installation of the jBPM.
 
-# [REQUERIMENTS]
+## [REQUERIMENTS]
 * Download from the jBPM site the last version 7.74.1.Final.
   At the moment of this article were reported 2 issued registered by the JIRA's:
   1. https://issues.redhat.com/browse/JBPM-10160 (jBPM 7.73 Installation does not work on java 11.0.16 anymore). 
@@ -11,7 +11,7 @@
 
 * OpenJDK version 8 installed
 
-# [STEPS]
+## [STEPS]
 1. Extract the zip file to a custom folder 
    $ unzip jbpm-server-7.74.1.Final-dist.zip
 2. Run the command to start application server (WildFly) and the jBPM components.
@@ -22,7 +22,7 @@
 wbadmin | admin,analyst,user,process-admin,kie-server
 kieserver | rest-all
 
-# [OUTCOMES]
+## [OUTCOMES]
 * You have the jBPM running! However, there are a lot of settings you can use or apply as security, persistence, clustering, cloud-native, tunning and so on and so forth.
 The next entries on the blog I will cover those topics.
 
