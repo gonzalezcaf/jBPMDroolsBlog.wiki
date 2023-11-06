@@ -1,7 +1,7 @@
 # GOAL
 * Execute a simple first installation of the jBPM.
 
-# REQUERIMENTS
+# REQUIREMENTS
 * Download from the jBPM site the last version 7.74.1.Final.
   At the moment of this article were reported 2 issued registered by the JIRA's:
   1. https://issues.redhat.com/browse/JBPM-10160 (jBPM 7.73 Installation does not work on java 11.0.16 anymore). 
