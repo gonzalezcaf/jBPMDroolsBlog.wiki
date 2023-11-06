@@ -1,5 +1,7 @@
 Date: Aug31st 2023
-# Installation
+
+***
+
 [OBJECTIVE]
 * Execute a simple first installation of the jBPM.
 
@@ -29,7 +31,3 @@ kieserver | rest-all
 The next entries on the blog I will cover those topics.
 
 See you soon!
-
-
-   
-
